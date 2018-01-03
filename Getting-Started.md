@@ -44,8 +44,8 @@ You should see the LED on the device turn blue. Congratulations, you've successf
 
 ```python
 from flipper import *
-gpio.enable(GPIO.IO4);
-gpio.write(GPIO.IO4);
+gpio.enable(gpio.io4);
+gpio.write(gpio.io4);
 ```
 
 If you have an LED attached to your Flipper board, you will see it turn on.
