@@ -1,5 +1,3 @@
-# Creating a Language Binding
-
 **Language -** Python
 
 Language bindings are the gateway between high level programming languages and the device's hardware. This article will describe how to create a language binding that uses libflipper to bring support for the Flipper platform to the Python programming language.
