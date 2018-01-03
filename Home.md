@@ -2,4 +2,4 @@ Flipper is an open-source embedded development platform that makes connecting ap
 
 ### Table of contents
 
-- [Getting Started](/Getting-Started)
+- [Getting Started](./Getting-Started)
