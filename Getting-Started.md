@@ -39,7 +39,7 @@ from flipper import *
 led.rgb(0, 0, 10)
 ```
 
-You should see the LED on the device turn blue. Congratulations, you've successfully set up your device! You can take this example a step further by turn on a GPIO pin.
+You should see the LED on the device turn blue. Congratulations, you've successfully set up your device! You can take this example a step further by turning on a GPIO pin.
 
 ```python
 from flipper import *
