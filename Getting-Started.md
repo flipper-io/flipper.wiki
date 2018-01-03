@@ -19,13 +19,13 @@ make install
 
 ### Update your device
 
-It is likely that the firmware installed on your device is outdated, please update it using the following commands.
+It is likely that the firmware installed on your device is outdated, please update it using the following command.
 
 ```
 make update
 ```
 
-You device is now raring to go! Get started with the platform by running one of the example programs.
+You should see the LED on the device illuminated green. Your device is now raring to go!
 
 ## Getting started using Python
 
