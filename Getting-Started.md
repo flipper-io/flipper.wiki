@@ -4,12 +4,12 @@ If you haven't yet picked up a Flipper board, please visit our store [here](http
 
 > Please be aware that the hardware is still under development and may differ from the final product, although changes are unlikely to be made at this point.
 
-## Install the Flipper Tools
+## Install Flipper
 
-#### Install dependencies.
+#### Install the project dependencies.]
 
 
-#### Build the repository.
+#### Build the repository
 ```
 git clone https://github.com/flipper_io/flipper.git
 cd flipper
@@ -17,18 +17,17 @@ make
 make install
 ```
 
-### Update the Device
+### Update your device
 
 It is likely that the firmware installed on your device is outdated, please update it using the following commands.
 
 ```
-make install-atmegau2
-make install-atsam4s
+make update
 ```
 
 You device is now raring to go! Get started with the platform by running one of the example programs.
 
-### Using Python
+## Getting started using Python
 
 #### Install the Python Language Bindings
 ```
