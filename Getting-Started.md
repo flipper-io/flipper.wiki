@@ -1,5 +1,3 @@
-# Getting Started
-
 If you haven't yet picked up a Flipper board, please visit our store [here](https://www.flipper.io/buy) and purchase a developer unit. All units are tested and shipped with the latest firmware.
 
 > Please be aware that the hardware is still under development and may differ from the final product, although changes are unlikely to be made at this point.
