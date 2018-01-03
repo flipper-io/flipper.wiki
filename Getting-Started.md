@@ -6,7 +6,7 @@ If you haven't yet picked up a Flipper board, please visit our store [here](http
 
 ## Install Flipper
 
-#### Install the project dependencies.]
+#### Install the project dependencies
 
 
 #### Build the repository
