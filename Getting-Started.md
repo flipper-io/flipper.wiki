@@ -19,7 +19,7 @@ apt-get install dfu-programmer avr-libc binutils-avr gcc-avr
 apt-get install libnewlib-arm-none-eabi binutils-arm-none-eabi gcc-arm-none-eabi
 ```
 
-#### Build the repository
+### Build the repository
 ```
 git clone https://github.com/flipper_io/flipper.git
 cd flipper
