@@ -1,11 +1,23 @@
 If you haven't yet picked up a Flipper board, please visit our store [here](https://www.flipper.io/buy) and purchase a developer unit. All units are tested and shipped with the latest firmware.
 
-> Please be aware that the hardware is still under development and may differ from the final product, although changes are unlikely to be made at this point.
+> Please be aware that the hardware is still under development and may differ from the final product. Though changes are unlikely to be made at this point.
 
 ## Install Flipper
 
 #### Install the project dependencies
 
+#### [Homebrew](https://brew.sh/)
+```
+brew tap osx-cross/avr osx-cross/arm
+brew install rust libusb avr-gcc dfu-programmer arm-gcc-bin
+```
+
+#### APT
+```
+apt-get install build-essential libusb-1.0-0-dev
+apt-get install dfu-programmer avr-libc binutils-avr gcc-avr
+apt-get install libnewlib-arm-none-eabi binutils-arm-none-eabi gcc-arm-none-eabi
+```
 
 #### Build the repository
 ```
