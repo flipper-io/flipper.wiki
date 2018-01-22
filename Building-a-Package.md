@@ -18,25 +18,21 @@ Once inside, we need to create the necessary files so that Flipper's build syste
 ```
 .
 ├── src
-│   └── main.c
+│   └── my_package.c
 ├── host
 │   └── main.c
 ├── makefile
 └── include
-    └── main.h
+    └── my_package.h
 ```
 
 ```
 mkdir src host include
-touch src/main.c host/main.c include/main.h makefile
+touch src/my_package.c host/main.c include/my_package.h makefile
 ```
 ### Populate the Makefile
 
 ```
-##
-## Example Makefile for a Flipper package
-##
-
 # This sets the name of the Flipper package being built
 PACKAGE := my_package
 
@@ -50,8 +46,8 @@ Next, we need to create a function in the `src` directory that will live on the 
 
 **include/main.h**
 ```c
-#ifndef __main_h__
-#define __main_h__
+#ifndef __my_package_h__
+#define __my_package_h__
 
 int my_package_function(void);
 
@@ -60,6 +56,8 @@ int my_package_function(void);
 
 **src/main.c**
 ```c
+#include <my_package.h>
+
 LF_FUNC int my_package_function(void) {
     return 1234;
 } 
@@ -72,6 +70,7 @@ A package isn't very useful unless we create a program that can call the functio
 **host/main.c**
 ```c
 #include <stdio.h>
+#include <my_package.h>
 
 int main(int argc, char *argv[]) {
 
@@ -99,7 +98,7 @@ make install
 
 ### Run
 
-The build products are placed in the `build` folder. Run the application by
+The built products are placed in the `build` folder. Run the application by
 
 ```
 ./build/host/my_package
