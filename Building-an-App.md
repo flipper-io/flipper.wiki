@@ -1,6 +1,6 @@
 Currently, the console doesn't have the ability to create applications for the device automatically. This functionality is on the way. In the mean time, we will have to create the directory structure of an app ourselves.
 
-An app has a `main()` function which is called when the it is loaded onto a device. An app gives the same functionality to Flipper that a `.ino` or "Sketch" gives to competing development platforms.
+An app has a `main()` function which is called when it is loaded onto a device. An app gives the same functionality to Flipper that a `.ino` or "Sketch" gives to competing development platforms.
 
 ### Create an App Directory
 
