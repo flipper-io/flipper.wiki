@@ -64,7 +64,7 @@ make
 To install the package onto the attached hardware
 
 ```sh
-make install
+make run
 ```
 
 ### Run
