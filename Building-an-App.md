@@ -6,7 +6,7 @@ An app has a `main()` function which is called when it is loaded onto a device. 
 
 First, create a directory to house the files that will be built into an application for the device. We will call the app that we're creating in this example `my_app`.
 
-```
+```sh
 mkdir my_app
 cd my_app
 ```
@@ -22,14 +22,14 @@ Once inside, we need to create the necessary files so that Flipper's build syste
 └── makefile
 ```
 
-```
+```sh
 mkdir src
 touch src/main.c makefile
 ```
 
 ### Populate the Makefile
 
-```
+```sh
 # This sets the name of the Flipper package being built
 PACKAGE := my_app
 
@@ -42,7 +42,7 @@ include flipper.mk
 Next, we need to create the function that will be run when the application is loaded.
 
 **src/main.c**
-```
+```c
 #include <stdio.h>
 
 int main(void) {
@@ -57,13 +57,13 @@ Since Flipper doesn't support command line arguments, the signature of the main 
 
 To build the package, simply
 
-```
+```sh
 make
 ```
 
 To install the package onto the attached hardware
 
-```
+```sh
 make install
 ```
 
