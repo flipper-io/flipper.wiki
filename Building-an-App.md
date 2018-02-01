@@ -43,9 +43,9 @@ Next, we need to create the function that will be run when the application is lo
 
 **src/main.c**
 ```c
-#include <stdio.h>
+#include <flipper.h>
 
-int main(void) {
+int main(int argc, char *argv[]) {
 
     return 0;
 }
