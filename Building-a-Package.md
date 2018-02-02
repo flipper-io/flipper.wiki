@@ -69,7 +69,7 @@ A package isn't very useful unless we create a program that can call the functio
 
 **host/main.c**
 ```c
-#include <stdio.h>
+#include <flipper.h>
 #include <my_package.h>
 
 int main(int argc, char *argv[]) {
