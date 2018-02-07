@@ -30,3 +30,50 @@ flipper_select(usb_device);
 ```
 
 It is not necessary to select a device unless you have multiple devices attached at once. libflipper will automatically select a device as soon as it is successfully attached.
+
+#### Creating a Device
+
+### Endpoints
+
+### Modules
+
+### Creating a Module
+
+In order to call a function on an attached Flipper device, you must first bind a device module to
+
+### Calling Functions
+
+To call a function, you must first create or obtain a `struct _lf_module *`. Once you have a pointer to a valid libflipper module, you can perform an invocation on one of its functions.
+
+To invoke a function that exists within a module, you need to know its index. The index of a module function is simply its position in the module's jumptable.
+
+```c
+int module_function(uint8_t a) {
+    return 0;
+}
+```
+
+```c
+//int result = function(0xa);
+struct _lf_module _module; // Initialize this before using it.
+struct _lf_arg *arg = lf_arg_create(lf_uint8_t, 0xa); // Create a new uint8_t with type 0xa.
+struct _lf_ll *args = NULL; // Create an empty argument list.
+lf_ll_append(&args, arg, free); // Append the argument to the argument list.
+int result = lf_invoke(&_module, 0, lf_int_t, args);
+```
+
+This is the most verbose way to use the libflipper API to perform a remote procedure call to a function. If you were writing a language binding, this is the API that you would use since you most likely wouldn't have access to C style macros, or even `<flipper.h>`.
+
+There is, however, an easier way to write this invocation. Libflipper provides several macros that make it easy and elegant to create remote procedure calls. Here is the same example as above using macros.
+
+```c
+int result = lf_invoke(&_module, 0, lf_int_t, lf_args(lf_uint8_t(0xa));
+```
+
+The `lf_args()` macro automatically builds the argument list given a set of up to 16 variadic parameters. The `lf_uint8_t()` macro takes an immediate value and manufactures the parameters that need to be provided to the `lf_args()` macro.
+
+### Transferring Data
+
+#### lf_push
+
+#### lf_pull
