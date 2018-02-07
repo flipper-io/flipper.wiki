@@ -5,5 +5,6 @@ Flipper is an open-source embedded development platform that makes connecting ap
 - [Getting Started](./Getting-Started)
 - [Building an App](./Building-an-App)
 - [Building a Package](./Building-a-Package)
+- [Creating a Language Binding](./Understanding-Libflipper)
 - [Creating a Language Binding](./Creating-a-Language-Binding)
 - [Using Flipper from Xcode](./Using-Flipper-from-Xcode)
