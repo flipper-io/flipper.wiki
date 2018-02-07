@@ -1,0 +1,63 @@
+### Getting the Number of Items
+
+```c
+/* Returns the number of items in the list. */
+size_t lf_ll_count(struct _lf_ll *ll);
+```
+
+The `lf_ll_count` function counts the number of items that live inside the linked list and returns this number as a `size_t`. It is safe to pass a `NULL` list to this function. If the list being counted is `NULL`, the result of the count will be `0`.
+
+### Appending an Item
+
+```c
+/* Appends the item to the list. Creates if necessary. */
+int lf_ll_append(struct _lf_ll **_ll, void *item, void *deconstructor);
+```
+
+The `lf_ll_append` function appends an item to the given linked list. You may notice that the first parameter to this function is a double pointer to a `struct _lf_ll`. When using this function, you must pass a reference to your linked list structure. This is useful because if the `lf_ll_append` function sees that the linked list has not been initialized, it will automatically create the linked list for you.
+
+```c
+typedef void (* lf_ll_destructor_func)(const void *_item);
+```
+
+The destructor is a pointer to a function that will be called with a single parameter referencing the item to be destroyed. Often, `free` is passed to the destructor to let the system deallocate the memory that was allocated to represent an item. However, a custom destructor function can also be created that handles special cases for destroying items when a linked list is release.
+
+### Getting an Item
+
+```c
+/* Retrieves an item from the list at the given index. */
+void *lf_ll_item(struct _lf_ll *ll, uint32_t index);
+```
+
+The `lf_ll_item` function will return the item at a specific index in the linked list. This is useful for building list types that behave like arrays.
+
+### Removing an Item
+
+```c
+/* Removes matching items from the list. */
+void lf_ll_remove(struct _lf_ll **_ll, void *item);
+```
+
+The `lf_ll_remove` function will remove an item if it is found in the list.
+
+### Mapping a Function
+
+```c
+typedef void (* lf_ll_applier_func)(const void *_item, void *_ctx);
+```
+
+```c
+/* Applys a fast enumeration function to each item in the list. */
+void lf_ll_apply_func(struct _lf_ll *ll, lf_ll_applier_func func, void *_ctx);
+```
+
+The `lf_ll_apply_func` is the most useful function exposed by the linked list API. This function enables a function to be applied to all of the items in the list. When this function is called, the linked list is iterated over and during each iteration the applier function is called with the item as well as the context that was supplied when the function was called.
+
+### Releasing an Item
+
+```c
+/* Releases the list and all of its items. */
+int lf_ll_release(struct _lf_ll **_ll);
+```
+
+When an entire linked list is no longer needed, the `lf_ll_release` function can be called. This function will iterate over each item in the list and call the destructor function for each item.
