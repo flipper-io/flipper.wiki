@@ -48,7 +48,8 @@ Next, we need to create the function that will be run when the application is lo
 int main(int argc, char *argv[]) {
 
     led.rgb(0, 0, 10); // Set the LED blue
-    gpio.write(IO0, 1); // Turn IO0 on 
+    gpio.enable(IO_1, 0); // enable IO1
+    gpio.write(IO_1, 0); // Turn IO1 on
 
     return 0;
 }
