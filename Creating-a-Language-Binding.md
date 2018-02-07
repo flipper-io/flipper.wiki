@@ -10,7 +10,7 @@ This article outlines how to create a language binding for the Python programmin
 
 ### The Basics of Libflipper
 
-Review the libflipper Wiki page here.
+Review the libflipper Wiki page [here](https://github.com/georgemorgan/flipper/wiki/Understanding-Libflipper).
 
 Before attempting to write a language binding, you should have a thorough understanding of how libflipper works and how to use it to interact with the device. The basics of how libflipper calls functions is reiterated here.
 
