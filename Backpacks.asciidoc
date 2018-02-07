@@ -1,0 +1,1 @@
+Backpacks enable the Flipper hardware to be expanded. These small boards plug into the top of a Flipper device and contain sensors, ports, or other interfaces that increase the capabilities of the Flipper platform.
