@@ -3,7 +3,7 @@ Flipper: Carbon is our flagship embedded development platform.
 ### Specifications
 
 | **CPU**            | 120MHz ARM Cortex-M4 |
-|--------------------|----------------------|
+|:------------------:|:--------------------:|
 | **Flash**          | 1MB                  |
 | **SRAM**           | 128KB                |
 | **External Flash** | 8MB                  |
