@@ -58,3 +58,9 @@ gpio.write(gpio.io4);
 ```
 
 If you have an LED attached to your Flipper board, you will see it turn on.
+
+## Getting started without a board
+
+If you don't have a board yet, don't worry! You can still get started using the Flipper platform using a tool that we call the Flipper Virtual Machine (FVM). You can think of FVM as the iPhone Simulator for Flipper. It lets you test Flipper applications without having a physical Flipper board attached.
+
+To learn more about FVM go [here](https://github.com/flipper-io/flipper/tree/master/utils/fvm).
