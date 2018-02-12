@@ -7,7 +7,7 @@ Flipper: Carbon is our flagship embedded development platform.
 | **Flash**          | 1MB                  |
 | **SRAM**           | 128KB                |
 | **External Flash** | 8MB                  |
-| **GPIO**           | 16x                  |
+| **GPIO**           | Up to 32                  |
 | **I2C**            | 2x                   |
 | **SPI**            | 4 slaves             |
 | **USART**          | 4x                   |
