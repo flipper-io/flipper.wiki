@@ -14,6 +14,6 @@ Flipper: Carbon is our flagship embedded development platform.
 | **DAC**            | 2x 1024 bit          |
 | **ADC**            | 8x 1024 bit          |
 | **Timer**          | 32x                  |
-| **PWM**            | 1x                   |
+| **PWM**            | 16x                   |
 | **Temperature**    | 1x                   |
 | **RTC**            | 1x                   |
