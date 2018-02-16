@@ -1,5 +1,3 @@
-## Getting Started
-
 1. **Install the dependencies**
    * `git`
    * GNU `make`
