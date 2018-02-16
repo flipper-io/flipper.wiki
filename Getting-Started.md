@@ -1,66 +1,45 @@
-If you haven't yet picked up a Flipper board, please visit our store [here](https://flipper.io/products/flipper-carbon-developer-unit) and purchase a developer unit. All units are tested and shipped with the latest firmware.
+## Getting Started
 
-> Please be aware that the hardware is still under development and may differ from the final product, though changes are unlikely to be made at this point.
+1. **Install the dependencies**
+   * `git`
+   * GNU `make`
+   * `avr-gcc` + `avr-libc`
+   * [`dfu-programmer`](https://dfu-programmer.github.io/)
+   * `arm-none-eabi-gcc` + `newlib`
+   * [`libusb`](http://libusb.info/)
+   * [`rust`](https://www.rust-lang.org/en-US/install.html)
 
-## Install Flipper
+    #### using [Homebrew](https://brew.sh/)
+    ```sh
+    brew tap osx-cross/avr osx-cross/arm
+    brew install rust libusb avr-gcc dfu-programmer arm-gcc-bin
+    ```
 
-#### Install the project dependencies
+    #### using APT
+    ```sh
+    apt-get install build-essential libusb-1.0-0-dev
+    apt-get install dfu-programmer avr-libc binutils-avr gcc-avr
+    apt-get install libnewlib-arm-none-eabi binutils-arm-none-eabi gcc-arm-none-eabi
+    ```
 
-#### [Homebrew](https://brew.sh/)
-```
-brew tap osx-cross/avr osx-cross/arm
-brew install rust libusb avr-gcc dfu-programmer arm-gcc-bin
-```
+2. **Clone the [repository](https://github.com/flipper-io/flipper)**
+   ```sh
+   git clone https://github.com/flipper-io/flipper.git
+   cd flipper
+   ```
+3. **Build and install**
+    ```sh
+    make all install
+    ```
+    > By default, the installation prefix is `/usr/local`. To specify a different prefix,
+      set the PREFIX environment variable to the path of your prefix.
 
-#### APT
-```
-apt-get install build-essential libusb-1.0-0-dev
-apt-get install dfu-programmer avr-libc binutils-avr gcc-avr
-apt-get install libnewlib-arm-none-eabi binutils-arm-none-eabi gcc-arm-none-eabi
-```
+4. **Update your device**
+    ```
+    make update
+    ```
+    You should see the LED on the device illuminated green. Your device is now raring to go!
 
-### Build the repository
-```
-git clone https://github.com/flipper_io/flipper.git
-cd flipper
-make
-make install
-```
-
-### Update your device
-
-It is likely that the firmware installed on your device is outdated, please update it using the following command.
-
-```
-make update
-```
-
-You should see the LED on the device illuminated green. Your device is now raring to go!
-
-## Getting started using Python
-
-#### Install the Python Language Bindings
-```
-make install-python
-```
-#### Make the LED turn blue
-```python
-from flipper import *
-led.rgb(0, 0, 10)
-```
-
-You should see the LED on the device turn blue. Congratulations, you've successfully set up your device! You can take this example a step further by turning on a GPIO pin.
-
-```python
-from flipper import *
-gpio.enable(gpio.io4);
-gpio.write(gpio.io4);
-```
-
-If you have an LED attached to your Flipper board, you will see it turn on.
-
-## Getting started without a board
-
-If you don't have a board yet, don't worry! You can still get started using the Flipper platform using a tool that we call the Flipper Virtual Machine (FVM). You can think of FVM as the iPhone Simulator for Flipper. It lets you test Flipper applications without having a physical Flipper board attached.
-
-To learn more about FVM go [here](https://github.com/flipper-io/flipper/tree/master/utils/fvm).
+5. **Install a language binding**
+    + [Python](https://github.com/flipper-io/flipper/wiki/Using-Python#install-the-python-bindings)
+    + [Rust](https://github.com/flipper-io/flipper/wiki/Using-Rust#install-the-python-bindings)
