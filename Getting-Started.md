@@ -41,3 +41,4 @@
 5. **Install a language binding**
     + [Python](https://github.com/flipper-io/flipper/wiki/Using-Python#install-the-python-bindings)
     + [Rust](https://github.com/flipper-io/flipper/wiki/Using-Rust#install-the-rust-bindings)
+    + [Objective-C/Swift](https://github.com/flipper-io/flipper/wiki/Using-Flipper-from-Xcode)
