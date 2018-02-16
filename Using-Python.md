@@ -2,7 +2,7 @@ This Wiki page details how to use Python to control a Flipper board.
 
 #### Install the Python Bindings
 
-To use Flipper from Python you will need to install the Python bindings. We are working on getting an entry in the [python package index](https://pypi.python.org/pypi), which will let users install the bindings using `pip`. But until then it's easy to install the bindings manually.
+To use Flipper from Python you will need to install the Python bindings. We are working on getting an entry in the [python package index](https://pypi.python.org/pypi) which will let users install the bindings using `pip`. But until then it's easy to install the bindings manually.
 
 Navigate to the root of the [repository](http://github.com/flipper-io/flipper) and run the install command.
 
