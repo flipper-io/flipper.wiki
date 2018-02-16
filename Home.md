@@ -14,6 +14,9 @@ Flipper is an open-source embedded development platform that makes connecting ap
 4. **Advanced Topics**
     - [Understanding Libflipper](./Understanding-Libflipper)
     - [Creating a Language Binding](./Creating-a-Language-Binding)
-    - [Using Flipper from Xcode](./Using-Flipper-from-Xcode)
+4. Languages
+    - [Python](./Using-Python)
+    - [Rust](./Using-Rust)
+    - [Objective-C/Swift](./Using-Flipper-from-Xcode)
 5. **Documentation**
     - [`struct _lf_ll *`](./Libflipper-Linked-Lists) - Libflipper Linked List Type
