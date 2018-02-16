@@ -10,7 +10,7 @@ Flipper is an open-source embedded development platform that makes connecting ap
     - [Building an App](./Building-an-App)
     - [Building a Package](./Building-a-Package)
 3. **Hardware**
-    - [Carbon](./Carbon)
+    - [Carbon](./Flipper-Carbon)
 4. **Advanced Topics**
     - [Understanding Libflipper](./Understanding-Libflipper)
     - [Creating a Language Binding](./Creating-a-Language-Binding)
