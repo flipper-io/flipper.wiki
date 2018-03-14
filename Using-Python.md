@@ -20,6 +20,6 @@ led.rgb(0, 0, 10)
 ### Turning on an IO pin.
 ```python
 from flipper import *
-gpio.enable(gpio.io4);
-gpio.write(gpio.io4);
+gpio.enable(gpio.IO_4, 0);
+gpio.write(gpio.IO_4, 0);
 ```
