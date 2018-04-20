@@ -15,6 +15,7 @@ make install-python
 #### Make the LED turn blue
 ```python
 from flipper import *
+attach()
 led.rgb(0, 0, 10)
 ```
 ### Turning on an IO pin.
