@@ -34,7 +34,8 @@
 
 4. **Update your device**
     ```
-    make update
+    make install-atmegau2
+    make install-atsam4s
     ```
     You should see the LED on the device illuminated green. Your device is now raring to go!
 
