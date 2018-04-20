@@ -42,3 +42,6 @@
     + [Python](https://github.com/flipper-io/flipper/wiki/Using-Python#install-the-python-bindings)
     + [Rust](https://github.com/flipper-io/flipper/wiki/Using-Rust#install-the-rust-bindings)
     + [Objective-C/Swift](https://github.com/flipper-io/flipper/wiki/Using-Flipper-from-Xcode)
+
+6. **Understand Development Mode**
+    + [Visit this wiki page.](https://github.com/flipper-io/flipper/wiki/Development-Mode)
