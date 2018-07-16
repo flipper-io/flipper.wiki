@@ -31,9 +31,9 @@ touch src/main.c makefile
 
 ```sh
 # This sets the name of the Flipper package being built
-PACKAGE := my_app
+MODULE := my_app
 
-# This next line *MUST* come after PACKAGE has been set
+# This next line *MUST* come after MODULE has been set
 include flipper.mk
 ```
 
@@ -68,7 +68,7 @@ make
 To install the package onto the attached hardware
 
 ```sh
-make run
+make install
 ```
 
 ### Run
