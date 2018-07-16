@@ -28,7 +28,7 @@ int main(int argc, char *argv[]) {
 and build
 
 ```sh
-gcc -lflipper -o main main.c
+gcc -o main main.c -lflipper
 ```
 
 ### Turning on an IO pin
@@ -50,5 +50,5 @@ int main(int argc, char *argv[]) {
 and build
 
 ```sh
-gcc -lflipper -o main main.c
+gcc -o main main.c -lflipper
 ```
