@@ -34,9 +34,9 @@ touch src/my_package.c host/main.c include/my_package.h makefile
 
 ```
 # This sets the name of the Flipper package being built
-PACKAGE := my_package
+MODULE := my_package
 
-# This next line *MUST* come after PACKAGE has been set
+# This next line *MUST* come after MODULE has been set
 include flipper.mk
 ```
 
